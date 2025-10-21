@@ -8,12 +8,13 @@
 
 ## Work Completed
 
-| Area | Description | PR / Commit |
-|------|--------------|--------------|
+| Area | Description | PR / Commit | Member |
+|------|--------------|--------------|-----------|
 | Frontend (Next.js) | Integrated Supabase email auth | commit |
 | Backend (Express) | Added `/api/plans/generate` route | commit |
 | Tests | Added Playwright E2E tests for plan generation | commit |
 | Docs | Updated root `README.md` with setup guide | commit |
+| User Stories | Added alternative user stories | no commit | Calvin |
 
 ---
 
