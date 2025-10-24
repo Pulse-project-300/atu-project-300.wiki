@@ -51,6 +51,7 @@ Outline planned goals or milestones for the coming week.
 
 ## Learning / Notes
 
+- [Onboarding Research](https://amalgama.co/the-psychology-behind-fitness-apps-onboarding/)
 - [Supabase Auth Docs](https://supabase.com/docs/guides/auth)
 - [Express Routing Best Practices](https://expressjs.com/en/guide/routing.html)
 - [Playwright Testing Guide](https://playwright.dev/docs/test-intro)
