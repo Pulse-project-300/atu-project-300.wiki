@@ -3,6 +3,8 @@
 ## Overview
  
 > Worked on designing ERD diagrams for `users`, `profiles`, `plans`, `workouts`, and `sessions`. 
+> Creating version 1 of adaptive training loop 
+ 
 
 ---
 
