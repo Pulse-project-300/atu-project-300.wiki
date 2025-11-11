@@ -3,7 +3,7 @@
 ## Overview
  
 > Getting the team up to speed on pull requests and merging branches 
-> 
+> Lnk to Mermaid docs for generating diagrams: https://mermaid.js.org/intro/
 
 ---
 
