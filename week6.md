@@ -2,6 +2,7 @@
 
 ## Overview
  
+> Getting the team up to speed on pull requests and merging branches 
 > 
 
 ---
@@ -10,23 +11,17 @@
 
 | Area | Description | PR / Commit |
 |------|--------------|--------------|
-| Frontend (Next.js) | Integrated Supabase email auth | commit |
-| Backend (Express) | Added `/api/plans/generate` route | commit |
-| Tests | Added Playwright E2E tests for plan generation | commit |
-| Docs | Updated root `README.md` with setup guide | commit |
+| 
 
 ---
 
 ## Technical Decisions
 
-- We Decided to use **Supabase** for authentication instead of custom JWT.
-- Split the backend into `/services/api` and `/services/ai-orchestrator`.
----
+- 
 
 ## Refactoring / Improvements
 
-- Restructured folder layout for clarity.
-- Added `.env.example` for environment variables.
+- 
 
 
 ---
