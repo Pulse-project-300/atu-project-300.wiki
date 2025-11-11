@@ -1,6 +1,3 @@
-# Workouts vs Sessions 
-
-
 A **workout** is basically a record of what exercises are being done, for example, a chest workout with sets, reps, and rest times. It shows what the user is supposed to do or has done. It’s more of a structured outline or log of training activities.
 A **session**, on the other hand, is the actual training event, and is when the user hits start and begins the workout in real time. It tracks when they trained, how long it lasted, and can include live data like heart rate, effort level, or AI feedback.
 
