@@ -10,8 +10,6 @@
 
 ## User Stories
 
-# User Stories 
-
 ## User Story 1 – Personalised Onboarding & Plan Generation
 
 **Story:**
