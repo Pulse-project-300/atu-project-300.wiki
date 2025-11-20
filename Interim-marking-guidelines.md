@@ -55,6 +55,10 @@
 
 ## Development
 (Code design/quality, extent of development)
+- [x] Signup/Signin with Supabase
+- [ ] Dashboard view displaying generated workout plans.
+- [ ]Generate Plan ->  API -> AI -> DB -> UI flow functional.
+- [ ] add more here.. 
 
 ## Source Control
 (Use of github, regular commits, branches)
