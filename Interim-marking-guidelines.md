@@ -1,7 +1,7 @@
 ## PRESENTATION 10%	 
 ### Organisation and structure
 (Use of PowerPoint, clearly outlines all work to date, clear structure with outline and summary)
-- [ ] Google sheets 
+- [ ] Google slides for video  
 - [ ] outline work to date 
 - [ ] clear structure 
 - [ ] outline 
@@ -9,16 +9,16 @@
 
 ### Delivery
 (Clear delivery, all team members participate, time adheres to guidelines, quality of recording and sound, talking heads on recording)
-- [ ] Use of Visual Aid
-- [ ] video outline 
-- [ ] rehersal video timed 
 
 (Slides make appropriate use of visual aids and graphics, appropriate amount of text, prototype demonstrated)
-- [ ] Google slides 
+- [ ] Google Slides 
 - [ ] visual aids 
 - [ ] video script 
+
 ### Q&A
 (All members participate in Q&A, clearly answer questions asked, demonstrate an understanding of work to date, talking heads for Q&A)
+- [ ] Prepare possible questions 
+- [ ] decide who will talk about what section 
 
 ## PROTOTYPE 20% 	 
 ### Project Definition
@@ -42,6 +42,10 @@
 
 ## UX Design
 (Wireframing/prototype)
+- [ ] low fedility wireframe 
+- [ ] mid fedility wireframe 
+- [ ] working prototype (decide what this includes) 
+
 
 ## Technical Design
 (Architecture, ERD, Class Diagrams)
