@@ -1,6 +1,6 @@
 ## PRESENTATION 10%	 
-Organisation and structure
-(Use of PowerPoint, clearly outlines all work to date, clear structure with outline and summary)
+###Organisation and structure
+- [ ] (Use of PowerPoint, clearly outlines all work to date, clear structure with outline and summary)
 Delivery
 (Clear delivery, all team members participate, time adheres to guidelines, quality of recording and sound, talking heads on recording)
 Use of Visual Aids
