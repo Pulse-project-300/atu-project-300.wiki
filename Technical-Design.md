@@ -4,6 +4,10 @@
 
 
 # ERD
+
+- list entities 
+
+
 - display erd's here 
 
 
