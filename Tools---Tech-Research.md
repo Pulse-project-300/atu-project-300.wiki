@@ -22,9 +22,17 @@
 
 ### OpenAI API 
 
+[OpenAI API Docs](https://openai.com/api/)
+
+
 ### Langflow 
 
+[Langflow Docs](https://docs.langflow.org/)
+
 ### FastAPI 
+
+[FastAPI](https://fastapi.tiangolo.com/)
+
 
 
 ### add more here 
