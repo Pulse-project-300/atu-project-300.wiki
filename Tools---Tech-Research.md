@@ -144,6 +144,8 @@ Langflow resources:
 
 [FastAPI](https://fastapi.tiangolo.com/)
 
+## Docker 
 
+[Docker compose docs](https://docs.docker.com/compose/)
 
 ### add more here 
