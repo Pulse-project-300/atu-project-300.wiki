@@ -146,6 +146,10 @@ Langflow resources:
 
 ## Docker 
 
+
+Resources: 
 [Docker compose docs](https://docs.docker.com/compose/)
+
+[Docker Compose Tutorial](https://www.youtube.com/watch?v=HG6yIjZapSA)
 
 ### add more here 
