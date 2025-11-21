@@ -101,7 +101,7 @@ Available equipment: {equipment}. Output in JSON format:
 Langflow automatically exposes this as an API endpoint, for example:
 
 ```bash
-POST http://localhost:8001/api/v1/run/<GENERATE_FLOW_ID>
+POST http://localhost:7860/api/v1/run/<GENERATE_FLOW_ID>
 
 ```
 
@@ -131,7 +131,7 @@ Output updated plan JSON only.
 Same API pattern:
 
 ```bash
-POST http://localhost:8001/api/v1/run/<ADAPT_FLOW_ID>
+POST http://localhost:7860/api/v1/run/<ADAPT_FLOW_ID>
 ```
 
 Langflow resources: 
