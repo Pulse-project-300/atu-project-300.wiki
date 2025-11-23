@@ -22,7 +22,9 @@
 
 ## OpenAI API 
 
-[OpenAI API Docs](https://openai.com/api/)
+OpenAI API Dashboard for Pulse
+
+<img width="1600" height="700" alt="Screenshot 2025-11-23 at 06 42 42" src="https://github.com/user-attachments/assets/549ba38a-4af8-42e9-b50d-9b4fa40520a9" />[OpenAI API Docs](https://openai.com/api/)
 
 ----
 ## Langflow 
