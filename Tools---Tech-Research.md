@@ -152,4 +152,8 @@ Resources:
 
 [Docker Compose Tutorial](https://www.youtube.com/watch?v=HG6yIjZapSA)
 
+[What is Docker?](https://www.youtube.com/watch?v=k29FmUcihSA&list=PLlrv2-wV8WA1eFpbPSIcLLYqJxZSPrISZ&index=1)
+
+[What is Docker Compose?](https://www.youtube.com/watch?v=BTXfR76WmCw&list=PLlrv2-wV8WA1eFpbPSIcLLYqJxZSPrISZ&index=2)
+
 ### add more here 
